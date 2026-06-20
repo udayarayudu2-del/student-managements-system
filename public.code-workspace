@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "public"
+		},
+		{
+			"path": "models"
+		},
+		{
+			"path": "node_modules"
+		},
+		{
+			"path": "routes"
+		}
+	],
+	"settings": {}
+}
